@@ -4,7 +4,7 @@ from web3 import Web3
 
 RPC_URL = os.getenv("RPC_URL")
 PRIVATE_KEY = os.getenv("PRIVATE_KEY")
-CONTRACT_ADDRESS = os.getenv("CONTRACT_ADDRESS")
+CONTRACT_ADDRESS = os.getenv("")
 
 if not all([RPC_URL, PRIVATE_KEY, CONTRACT_ADDRESS]):
     raise RuntimeError(
