@@ -2,7 +2,7 @@ import os
 import time
 from web3 import Web3
 
-RPC_URL = os.getenv("RPC_URL")
+RPC_URL = os.getenv("")
 PRIVATE_KEY = os.getenv("PRIVATE_KEY")
 CONTRACT_ADDRESS = os.getenv("CONTRACT_ADDRESS")
 
